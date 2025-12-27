@@ -1,0 +1,98 @@
+* 					{ margin:0; padding:0; }
+a img 				{ border: none; }
+a					{ text-decoration: none; color: #8a949a;}
+a:hover				{ text-decoration: underline; }
+
+body 				{  font-family: "Myriad Pro", Arial }
+
+
+
+/*------Common------*/
+#wrapper-container,
+#wrapper,
+#header-container,
+#header,
+#content-container
+#content,
+#banner,
+#footer-container
+#footer				{ width: 940px; margin: 0 auto; overflow: hidden; }
+
+
+
+/*------Columns-----*/
+.col300				{ width: 300px; }
+.col460				{ width: 460px; }
+
+
+
+/*------Header------*/
+#header_container	{ height: 100px; }
+#header				{ }
+#header a			{ font-size: 24px; margin: 35px 0 0 20px; float: left; display: block; }
+#header a img		{ }
+#head_nav			{ width:300px; margin: 0 10px 0 0; float: right; font-size: 14px; } 
+#head_nav ul li		{ float:right; list-style-type: none; }
+#head_nav ul li a	{ display:block; float: right; list-style-type: none;}
+#head_nav ul li.contact a 	{ color: #666; }
+
+
+
+
+/*------Content------*/
+#content_container	{  }
+#content			{  }
+
+
+
+/*----Features----*/
+#features			{ margin: 20px 0; }
+#features .alpha	{ background: url(../images/feature-1.jpg) no-repeat; height: 163px; }
+#features .beta		{ background: url(../images/feature-2.jpg) no-repeat; height: 163px; }
+#features .omega	{ background: url(../images/feature-3.jpg) no-repeat; height: 163px; }
+#features a			{ display: block; width: 300px; text-align: center; height: 30px; margin-top: 124px; font-size: 24px; color: #dddddd; }
+
+
+
+
+
+/*------Banner------*/
+#banner				{ margin-bottom: 20px; }
+div#banner #banner-1	{ height: 164px; background: url(../images/banner.jpg) no-repeat; }
+
+
+
+
+/*-------Forms------*/
+fieldset			{ border: none; }
+.formheight			{ height: 460px; }
+form .required		{ color: #f00; }
+form label.error	{ color: #f00; }
+form p.disclaimer	{ font-size: .8em; }
+div.error_summary label {display: block; color: #f00; }
+
+
+
+/*------Footer------*/
+#footer_container	{ }
+#footer				{ }
+#breadbox			{ padding-top: 20px; clear: both; }
+#breadbox ul li  	{ list-style-type: none; color: #8a949a; display: inline; }
+#breadbox a			{ color: #8a949a; }
+
+
+#legal				{ color: #8a949a; margin-top: 5px;  }
+#legal a			{ color: #8a949a; }
+#legal p			{ margin-right: 30px; float: left; }
+#legal ul			{ float: left; }
+#legal ul li		{ display: inline; padding: 0 6px 0 6px; }
+#legal ul li a		{ color: #8a949a; }
+#legal p.sitecredit	{ float: right; }
+
+
+/*----Special Classes----*/
+.colmarg			{ margin: 0 20px 0 0; float: left; }
+.lfloat				{ float: left; }
+.contact			{ border-right: 1px solid #8a949a; padding: 0 9px 0 0;}
+.privacy			{ border-right: 1px solid #8a949a; padding: 0 9px;}
+.terms				{ padding-left: 9px;}
